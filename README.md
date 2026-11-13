@@ -40,8 +40,9 @@ which party do fourteen frontier language models write like?
 
 **[Prasine Index](https://github.com/MartinBlomqvistDev/prasine-index)** · [prasineindex.com](https://prasineindex.com)
 
-Seven-agent pipeline that checks EU corporate sustainability claims against 22 open
-datasets and returns a scored evidence chain. Anthropic SDK and LangGraph.
+Checks the climate claims of large European companies against public records and
+publishes each assessment with its evidence. Seven-agent pipeline: Anthropic SDK, with
+LangGraph for the parallel checks of 21 open data sources.
 
 **[GALDR](https://github.com/MartinBlomqvistDev/galdr-engine)**
 
