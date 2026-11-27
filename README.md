@@ -33,7 +33,7 @@ precision from 0.102 to 0.242, p = 0.024 on a block permutation. 415 tests.
 **[Maktspråk](https://github.com/MartinBlomqvistDev/maktsprak)** · [maktsprak.se](https://maktsprak.se)
 
 Predicts which Swedish party wrote a parliamentary speech. Fine-tuned KB-BERT at
-0.628 accuracy and 0.619 macro-F1, evaluated on 146 speakers held out of training,
+0.612 accuracy and 0.606 macro-F1, evaluated on 99 politicians absent from training under every name,
 served from FastAPI on Cloud Run over a 75,148-speech Riksdag corpus that rebuilds
 from source. The site carries a study that turns the classifier into an instrument:
 which party do fourteen frontier language models write like?
