@@ -51,7 +51,7 @@ authors the story graph and directs the AI per scene. Dice and authored rules
 decide every outcome; the AI narrates it. Games are being moved into validated
 YAML packages with Swedish and English language packs. Voice benchmark: 2.9s
 input-to-first-audio p50 (May 2026), too slow for conversational turn-taking.
-600 tests.
+645 tests.
 
 ## Elsewhere
 
