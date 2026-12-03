@@ -46,10 +46,12 @@ LangGraph for the parallel checks of 21 open data sources.
 
 **[GALDR](https://github.com/MartinBlomqvistDev/galdr-engine)**
 
-Async AI orchestration for interactive storytelling, built without LangChain.
-Deterministic game logic decides what happens; the LLM only narrates it. Voice
-benchmark: 2.7s input-to-first-audio p50, too slow for conversational turn-taking.
-189 tests.
+Voice-first engine for interactive stories, built without LangChain. A dramatist
+authors the story graph and directs the AI per scene. Dice and authored rules
+decide every outcome; the AI narrates it. Games are being moved into validated
+YAML packages with Swedish and English language packs. Voice benchmark: 2.9s
+input-to-first-audio p50 (May 2026), too slow for conversational turn-taking.
+600 tests.
 
 ## Elsewhere
 
